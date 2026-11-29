@@ -1,0 +1,4 @@
+Java I/O streams allow reading and writing data efficiently.
+This line has the maximum number of words in the entire sample file for task one testing.
+FilterWriter and FilterReader process character streams.
+Short line.

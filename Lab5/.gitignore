@@ -1,0 +1,13 @@
+*.class
+*.dat
+encrypted.txt
+decrypted.txt
+
+.vscode/
+.idea/
+*.iml
+bin/
+out/
+
+.DS_Store
+Thumbs.db
