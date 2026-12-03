@@ -1,0 +1,16 @@
+*.class
+*.log
+*.log.lck
+*.dat
+sample.txt
+encrypted.txt
+decrypted.txt
+
+.vscode/
+.idea/
+*.iml
+bin/
+out/
+
+.DS_Store
+Thumbs.db
