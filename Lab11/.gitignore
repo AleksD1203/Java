@@ -1,0 +1,12 @@
+*.class
+*.db
+lib/*.jar
+
+.vscode/
+.idea/
+*.iml
+bin/
+out/
+
+.DS_Store
+Thumbs.db
